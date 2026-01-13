@@ -1,6 +1,6 @@
 using DistributedSystemsTemplatesAndDesigns;
 using DistributedSystemsTemplatesAndDesigns.Models;
-using DistributedSystemsTemplatesAndDesigns.Services.Contract;
+using DistributedSystemsTemplatesAndDesigns.Services;
 using DistributedSystemsTemplatesAndDesigns.Services.Implementation;
 using DistributedSystemsTemplatesAndDesigns.Worker;
 using Microsoft.EntityFrameworkCore;
