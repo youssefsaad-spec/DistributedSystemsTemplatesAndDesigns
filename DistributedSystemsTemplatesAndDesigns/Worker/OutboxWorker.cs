@@ -1,7 +1,5 @@
 ﻿
-using Dapper;
-using DistributedSystemsTemplatesAndDesigns.Models;
-using DistributedSystemsTemplatesAndDesigns.Services.Contract;
+using DistributedSystemsTemplatesAndDesigns.Services;
 using Microsoft.EntityFrameworkCore;
 using Npgsql;
 using Polly;

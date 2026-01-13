@@ -1,11 +1,17 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36811.4 d17.14
+VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DistributedSystemsTemplatesAndDesigns", "DistributedSystemsTemplatesAndDesigns\DistributedSystemsTemplatesAndDesigns.csproj", "{503FCC82-41CA-40E5-85FB-868E249D4523}"
 EndProject
 Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{81DDED9D-158B-E303-5F62-77A2896D2A5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DistributedSystemTemplate.Domain", "..\DistributedSystemTemplate.Domain\DistributedSystemTemplate.Domain.csproj", "{AEA02E3C-F690-4853-AB0A-358F22FD83BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DistributedSystemTemplate.Application", "..\DistributedSystemTemplate.Application\DistributedSystemTemplate.Application.csproj", "{B8BCF3D6-E782-42E4-8F82-3002A4DF8AA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DistributedSystemTemplate.Infrastructure", "..\DistributedSystemTemplate.Infrastructure\DistributedSystemTemplate.Infrastructure.csproj", "{D45547CF-07C9-4F5C-9367-1534C3DBA6D5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +27,18 @@ Global
 		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEA02E3C-F690-4853-AB0A-358F22FD83BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEA02E3C-F690-4853-AB0A-358F22FD83BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEA02E3C-F690-4853-AB0A-358F22FD83BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEA02E3C-F690-4853-AB0A-358F22FD83BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8BCF3D6-E782-42E4-8F82-3002A4DF8AA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8BCF3D6-E782-42E4-8F82-3002A4DF8AA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8BCF3D6-E782-42E4-8F82-3002A4DF8AA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8BCF3D6-E782-42E4-8F82-3002A4DF8AA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D45547CF-07C9-4F5C-9367-1534C3DBA6D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D45547CF-07C9-4F5C-9367-1534C3DBA6D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D45547CF-07C9-4F5C-9367-1534C3DBA6D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D45547CF-07C9-4F5C-9367-1534C3DBA6D5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
