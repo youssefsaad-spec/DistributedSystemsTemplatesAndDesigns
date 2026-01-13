@@ -1,0 +1,6 @@
+@DistributedSystemsTemplatesAndDesigns_HostAddress = http://localhost:5079
+
+GET {{DistributedSystemsTemplatesAndDesigns_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

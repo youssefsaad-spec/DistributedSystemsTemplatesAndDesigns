@@ -1,0 +1,64 @@
+version: "3.9"
+
+networks:
+  myapp_network:  # ????? ???? ????? ????? ???????
+    driver: bridge
+
+services:
+  distributedsystemstemplatesanddesigns:
+    image: ${DOCKER_REGISTRY-}distributedsystemstemplatesanddesigns
+    build:
+      context: .
+      dockerfile: DistributedSystemsTemplatesAndDesigns/Dockerfile
+    depends_on:
+      - postgres
+      - rabbitmq
+    environment:
+      # PostgreSQL connection
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: appdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: secret
+
+      # RabbitMQ connection
+      RABBITMQ_HOST: rabbitmq
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: guest
+      RABBITMQ_PASSWORD: guest
+    ports:
+      - "5000:80"   # App port mapping
+    networks:
+      - myapp_network
+
+  postgres:
+    image: postgres:15
+    container_name: postgres
+    environment:
+      POSTGRES_DB: appdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: secret
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - myapp_network
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    ports:
+      - "5672:5672"       # AMQP port
+      - "15672:15672"     # Management UI
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    networks:
+      - myapp_network
+
+volumes:
+  postgres_data:
+  rabbitmq_data:
